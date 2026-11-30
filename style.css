@@ -1,0 +1,283 @@
+body {
+    background-color: #111827;
+    color: white;
+    font-family: Arial;
+}
+header {
+    background-color: #1F2937;
+    padding: 20px;
+}
+header {
+    background-color: #1F2937;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    color: #9CA3AF;
+    font-size: 18px;
+}
+
+
+main {
+    padding: 30px;
+}
+
+.category {
+    margin-bottom: 40px;
+}
+
+.category h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.software-list {
+    display: flex;
+    gap: 20px;
+}
+
+.software-card {
+    background-color: #1F2937;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.software-card p {
+    color: #9CA3AF;
+    font-size: 14px;
+}
+
+
+
+.categories {
+    padding: 30px;
+}
+
+.categories h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background-color: #1F2937;
+    padding: 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.category-card:hover {
+    background-color: #374151;
+    transform: translateY(-4px);
+}
+
+.category-card p {
+    color: #9CA3AF;
+    font-size: 14px;
+}
+
+.category-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.software-list {
+    display: grid;
+    grid-template-columns: repeat(10, 250px);
+    gap: 15px;
+}
+
+.software-card {
+    background-color: #1F2937;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.software-card:hover {
+    background-color: #374151;
+    transform: translateY(-4px);
+}
+
+.software-card p {
+    color: #9CA3AF;
+    font-size: 14px;
+}
+
+.software-card {
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+
+/* Keep links from changing color after being visited */
+a,
+a:visited {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover,
+a:active {
+    color: inherit;
+}
+
+.software-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+
+
+
+/* ABOUT PAGE */
+
+.about-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.about-hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #1F2937;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.about-hero img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.about-hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.about-hero p {
+    color: #9CA3AF;
+    font-size: 17px;
+}
+
+.about-section {
+    background-color: #1F2937;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.about-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #60A5FA;
+}
+
+.about-section p {
+    color: #D1D5DB;
+    line-height: 1.8;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 15px;
+}
+
+.about-card {
+    background-color: #374151;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.about-card h3 {
+    margin-top: 0;
+    color: #93C5FD;
+}
+
+.about-card p {
+    font-size: 14px;
+}
+
+.about-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.about-categories span {
+    background-color: #374151;
+    padding: 12px 18px;
+    border-radius: 8px;
+    color: #D1D5DB;
+}
+
+.about-footer {
+    text-align: center;
+    padding: 20px;
+    color: #9CA3AF;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 28px;
+    }
+
+    .about-section {
+        padding: 22px;
+    }
+}
+
+.player-portrait img {
+    width: 100%;
+    max-width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Căn giữa chú thích ảnh */
+.player-portrait figcaption {
+    text-align: center;
+    margin-top: 10px;
+}
